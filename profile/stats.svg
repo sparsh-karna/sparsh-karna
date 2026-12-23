@@ -9,7 +9,7 @@
         aria-labelledby="descId"
       >
         <title id="titleId">Sparsh Karna's GitHub Stats, Rank: C+</title>
-        <desc id="descId">Total Stars Earned: 3, Total Commits  : 1545, Total PRs: 20, Total Issues: 2, Contributed to (last year): 6</desc>
+        <desc id="descId">Total Stars Earned: 3, Total Commits  : 1547, Total PRs: 20, Total Issues: 2, Contributed to (last year): 6</desc>
         <style>
           .header {
             font: 600 18px 'Segoe UI', Ubuntu, Sans-Serif;
@@ -73,7 +73,7 @@
         stroke-dashoffset: 251.32741228718345;
       }
       to {
-        stroke-dashoffset: 191.73766777167077;
+        stroke-dashoffset: 191.7177815751236;
       }
     }
   
